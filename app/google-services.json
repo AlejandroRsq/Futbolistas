@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "758423949893",
+    "firebase_url": "https://futbolistas-f4681-default-rtdb.firebaseio.com",
+    "project_id": "futbolistas-f4681",
+    "storage_bucket": "futbolistas-f4681.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758423949893:android:834ef9066a3c432fc9492c",
+        "android_client_info": {
+          "package_name": "com.example.futbolistas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyDsJwumqbHOpVIgpjLcXbc5qrZCXp32E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
